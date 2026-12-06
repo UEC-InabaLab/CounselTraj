@@ -16,8 +16,11 @@ that may be present in the upstream project repository.
 | `data/smilechat_derived.jsonl.gz` | SmileChat | CC0-1.0 for the released contributions, subject to applicable source rights and notices |
 | `data/psydt_derived.jsonl.gz` | PsyDTCorpus | Apache-2.0, preserving applicable source notices |
 | `data/cpsycound_derived.jsonl.gz` | CPsyCounD | CC-BY-SA-4.0 for the released adaptation, preserving applicable source notices |
+| `annotation/data/kokorochat_da.jsonl.gz` | KokoroChat sessions with DA annotations | CC-BY-NC-ND-4.0; see the annotation data card and source notices |
 
-Each record carries a `license` identifier. Full texts are in `LICENSES/`.
+Each CounselTrajD record in `data/` carries a `license` identifier. The KokoroChat
+annotation license is recorded in `annotation/data/manifest.json`.
+Full texts are in `LICENSES/`.
 Attribution, source links, and modification descriptions are in
 `THIRD_PARTY_NOTICES.md` and must accompany redistributed source-derived material
 as required by its applicable terms. Retain any applicable upstream NOTICE or

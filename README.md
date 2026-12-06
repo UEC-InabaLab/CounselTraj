@@ -38,6 +38,9 @@ to expand brief Chinese synthetic counseling dialogues.
    The [DA annotation prompts](annotation/README.md) include Japanese client and
    counselor templates, plus Chinese and English client templates for cross-dataset
    analysis.
+   [KokoroChat DA annotations](annotation/data/README.md) are available for 1,006
+   sessions, with client tags from `gemini-3.1-flash-lite` and counselor tags from
+   `gemini-2.5-flash`.
 2. **Construct brief dialogues.** Rewrite the Japanese sessions into brief Chinese
    dialogues, pairing each brief dialogue with its original annotated trajectory.
 3. **Train the trajectory planner.** Fine-tune Qwen3-8B on these pairs to predict

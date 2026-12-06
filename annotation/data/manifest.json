@@ -1,0 +1,67 @@
+{
+  "dataset": "KokoroChat dialogue-act annotations",
+  "source_dataset": "KokoroChat",
+  "source_url": "https://github.com/UEC-InabaLab/KokoroChat",
+  "paper_url": "https://arxiv.org/abs/2611.24168",
+  "license": "CC-BY-NC-ND-4.0",
+  "annotation_models": {
+    "client": "gemini-3.1-flash-lite",
+    "counselor": "gemini-2.5-flash"
+  },
+  "annotation_model_source": "CounselTraj paper, Section 4.1 and Appendices A.4 and B.1",
+  "dialogues": 1006,
+  "utterances": 119546,
+  "utterances_by_role": {
+    "counselor": 59750,
+    "client": 59796
+  },
+  "tagged_utterances": 119213,
+  "missing_tags_by_role": {
+    "client": 289,
+    "counselor": 44
+  },
+  "missing_utterance_text_by_role": {
+    "client": 112
+  },
+  "tag_counts_by_role": {
+    "client": {
+      "Agreement": 5269,
+      "Backchannel": 5321,
+      "DetailedDescription": 21935,
+      "Greeting": 1910,
+      "Hesitation": 696,
+      "Other": 451,
+      "PositiveEmotion": 2751,
+      "Question": 660,
+      "Request": 621,
+      "Resistance": 98,
+      "SelfDisclosure": 8390,
+      "SimpleAnswer": 7285,
+      "Thanking": 3286,
+      "UnderstandingCheck": 834
+    },
+    "counselor": {
+      "Affirm": 7483,
+      "Backchannel": 5635,
+      "ClosedQuestion": 4597,
+      "Greeting": 1531,
+      "Inform": 2762,
+      "OpenQuestion": 10684,
+      "Other": 4532,
+      "Paraphrase": 4426,
+      "Reflection": 11357,
+      "Suggest": 4179,
+      "Thanking": 2520
+    }
+  },
+  "selection": "Sessions paired with the 1,006 brief dialogues used for trajectory-planner training.",
+  "fields_omitted": [
+    "think"
+  ],
+  "files": {
+    "kokorochat_da.jsonl.gz": {
+      "sha256": "08bbf18dbba392c4472397e32326dbffcfd2151dad10893a231f99c4b283baff",
+      "bytes": 3572239
+    }
+  }
+}

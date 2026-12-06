@@ -1,6 +1,18 @@
-# Dialogue-act annotation prompts
+# Dialogue-act annotations and prompts
 
 📄 **Paper:** [CounselTraj (arXiv:2611.24168)](https://arxiv.org/abs/2611.24168)
+
+## KokoroChat annotation data
+
+The [released annotations](data/README.md) contain **1,006 KokoroChat sessions**
+with DA labels for both speakers: client utterances were annotated using
+`gemini-3.1-flash-lite`, and counselor utterances using `gemini-2.5-flash`, as
+reported in the paper.
+
+📥 [Download annotated sessions](data/kokorochat_da.jsonl.gz) ·
+[Schema, statistics, and license](data/README.md)
+
+## Annotation prompts
 
 These prompts assign dialogue-act tags to existing counseling utterances for
 trajectory construction and cross-dataset dialogue-act analysis. The files retain

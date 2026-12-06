@@ -2,7 +2,25 @@
 
 CounselTrajD is generated using seed conversations from the following datasets.
 The source dataset names and original record identifiers are retained for
-provenance; raw source conversations are not included in this release.
+provenance; raw seed conversations are not included in CounselTrajD.
+
+The separately released KokoroChat DA annotations in `annotation/data/` include
+stored Japanese utterance text and are described below.
+
+## KokoroChat: 1,006 DA-annotated sessions
+
+- Creators: Zhiyang Qi, Takumasa Kaneko, Keiko Takamizo, Mariko Ukiyo, and Michimasa Inaba.
+- Source: https://github.com/UEC-InabaLab/KokoroChat
+- Paper: [KokoroChat: A Japanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors](https://aclanthology.org/2025.acl-long.608/). ACL 2025.
+- License: CC-BY-NC-ND-4.0; upstream text retained in `LICENSES/CC-BY-NC-ND-4.0.txt`.
+- Changes: selected the 1,006 sessions paired with trajectory-planner training
+  briefs; included client and counselor DA labels; omitted model-generated
+  annotation explanations and session-review fields. Available text, timestamps,
+  labels, and entry order are retained. Missing labels or text remain null.
+- Annotation models reported in the CounselTraj paper: `gemini-3.1-flash-lite`
+  for clients and `gemini-2.5-flash` for counselors.
+- This Japanese annotation release is separate from CounselTrajD and does not
+  inherit the repository's Apache-2.0 code license.
 
 ## SmileChat: 7,672 derived dialogues
 

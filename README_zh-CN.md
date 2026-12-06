@@ -23,6 +23,7 @@ CounselTraj 从 [KokoroChat](https://github.com/UEC-InabaLab/KokoroChat) 中学�
 ![CounselTraj 数据构建流程](assets/fig_framework.png)
 
 1. **标注对话行为。** 对选定 KokoroChat 会话中来访者和咨询师的发言进行标注，得到完整的 DA 轨迹。[DA 标注提示词](annotation/README.md) 包括日文来访者版、日文咨询师版，以及用于跨数据集分析的中文和英文来访者版。
+   已提供 [1,006 段 KokoroChat 会话的 DA 标注数据](annotation/data/README.md)，包含来访者和咨询师双方标签；来访者使用 `gemini-3.1-flash-lite` 标注，咨询师使用 `gemini-2.5-flash` 标注。
 2. **构建简短对话。** 将日语会话改写为简短的中文对话，并与原始会话的标注轨迹配对。
 3. **训练轨迹规划模型。** 使用这些配对数据微调 Qwen3-8B，使其根据简短对话预测完整会话级 DA 轨迹。
 4. **为新输入规划轨迹。** 将规划模型应用于 SmileChat、CPsyCounD 和 PsyDTCorpus 的简短对话，根据各自输入生成轨迹。
